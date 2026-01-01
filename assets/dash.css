@@ -1,0 +1,95 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* body */
+body {
+    min-height: 100vh;
+    background: #f4f6f8;
+    padding: 40px 20px;
+}
+
+/* table */
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* table header */
+table th {
+    background-color: #667eea;
+    color: #fff;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+/* table data */
+table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-size: 14px;
+}
+
+/* last row border remove */
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* hover */
+table tbody tr:hover {
+    background-color: #f1f3f9;
+}
+
+/* edit button */
+table button {
+    background-color: #4caf50;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+table button a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+table button:hover {
+    background-color: #43a047;
+}
+
+/* logout form */
+form {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+/* logout button */
+form button {
+    background-color: #e63946;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #c62828;
+}
